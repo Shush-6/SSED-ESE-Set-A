@@ -66,7 +66,6 @@ Production-ready containerization, Kubernetes deployment, Prometheus monitoring,
 │   ├── grafana-dashboard.json     # Exported "Online Bookstore Monitoring" dashboard JSON
 │   └── grafana-alert-rule.yaml    # Unified Alerting rule: High HTTP 5xx Error Rate (>5% for 2m)
 ├── screenshots/                   # Verification screenshots (Bookstore UI, Prometheus, Grafana, Alert)
-├── Online-Bookstore-Deployment-and-Monitoring-Report.pdf  # Full PDF report with all screenshots & outputs
 └── docker-compose.yml             # Local multi-container composition
 ```
 
